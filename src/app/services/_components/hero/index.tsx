@@ -44,13 +44,13 @@ const Hero = () => {
 								<HeroLinks />
 
 								{/* Stats proof strip */}
-								<div className="mt-10 flex gap-10">
+								<div className="mt-10 flex flex-wrap gap-x-10 gap-y-6">
 									{STATS.map((stat) => (
 										<div
 											key={stat.label}
-											className="max-w-[7.5rem]"
+											className="max-w-[9rem]"
 										>
-											<p className="font-breadDisplay font-[900] tracking-tight text-primary-orange text-4xl leading-10">
+											<p className="font-breadDisplay font-[900] tracking-tight whitespace-nowrap text-primary-orange text-4xl leading-10">
 												{stat.value}
 											</p>
 											<Body className="mt-2 text-paper-main">
