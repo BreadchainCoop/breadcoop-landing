@@ -60,7 +60,7 @@ export function CooperativeServices() {
             {/* Background Logo */}
             <div className="absolute -left-30 top-1/2 transform -translate-y-1/2">
               <Image
-                src="/sourdough-systems-logo.svg"
+                src="/logo-line-orange.svg"
                 alt=""
                 width={400}
                 height={400}
@@ -75,8 +75,8 @@ export function CooperativeServices() {
                   WITH YOU<span className="hidden md:inline">.</span>
                 </Heading2>
                 <Body className="text-paper-main mb-8">
-                  Sourdough Systems is our full service web3 development studio
-                  where we build applications with others.
+                  We design and build software for communities, cooperatives
+                  and the teams that serve them, from smart contracts to apps.
                 </Body>
               </div>
               <div className="mt-auto">
