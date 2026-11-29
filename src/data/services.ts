@@ -181,7 +181,7 @@ export const OFFERINGS: Offering[] = [
 			"Clickable prototype",
 			"Fixed quote for the build",
 		],
-		price: { from: 8000, currency: "USD", unit: "project" },
+		price: { from: 500, currency: "USD", unit: "project" },
 		priceNote: "Credited toward a Project Build",
 	},
 	{
@@ -196,7 +196,7 @@ export const OFFERINGS: Offering[] = [
 			"Handover docs",
 			"A support window after launch",
 		],
-		price: { from: 25000, currency: "USD", unit: "project" },
+		price: { from: 1000, currency: "USD", unit: "project" },
 		priceNote: "Quoted after discovery",
 	},
 	{
@@ -211,7 +211,7 @@ export const OFFERINGS: Offering[] = [
 			"Roadmap planning",
 			"Maintenance",
 		],
-		price: { from: 12000, currency: "USD", unit: "month" },
+		price: { from: 5000, currency: "USD", unit: "month" },
 	},
 ];
 
