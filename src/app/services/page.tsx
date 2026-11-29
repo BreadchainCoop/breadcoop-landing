@@ -2,14 +2,16 @@ import type { Metadata } from "next";
 import { Footer } from "@/components/Footer/Footer";
 import { Navbar } from "@/components/Navbar/Navbar";
 import Hero from "./_components/hero";
-import WhatWeCanDevelop, { SERVICES } from "./_components/what-we-can-develop";
+import WhatWeCanDevelop from "./_components/what-we-can-develop";
+import FAQ from "./_components/faq";
+import { ORGANIZATION_ID, servicesJsonLd } from "@/data/services";
 import IndustryClients from "./_components/industry-clients";
 import HowWeDeliver from "./_components/how-we-deliver";
 import FinalCTA from "./_components/final-cta";
 import Testimonials, { TESTIMONIALS } from "./_components/testimonials";
 
 const description =
-	"Worker-owned development cooperative. Smart contract development, stablecoin and treasury systems, full-stack dApp and mobile development, AI agents and automation, UX/UI design and frontend. Trusted by the Ethereum Foundation, Curve Labs, and European Commission-funded projects.";
+	"Worker-owned development cooperative. Smart contract development, stablecoins and community finance protocols, Web3 app design and frontend, private messaging bots and AI assistants, workshops and technical writing. Trusted by the Ethereum Foundation, Stellar, Optimism and European Commission-funded projects.";
 
 export const metadata: Metadata = {
 	title: "Services",
@@ -25,31 +27,11 @@ export const metadata: Metadata = {
 };
 
 // Page-level structured data, built from the same data the page renders
-// (SERVICES / TESTIMONIALS) so there is one source of truth — no duplicated,
-// hand-maintained copies and no fabricated ratings.
-const servicesLd = {
-	"@context": "https://schema.org",
-	"@type": "Organization",
-	name: "Bread Cooperative",
-	url: "https://bread.coop",
-	hasOfferCatalog: {
-		"@type": "OfferCatalog",
-		name: "Services",
-		itemListElement: SERVICES.map((service) => ({
-			"@type": "Offer",
-			itemOffered: {
-				"@type": "Service",
-				name: service.title,
-				description: service.description,
-			},
-		})),
-	},
-};
-
+// (src/data/services.ts and TESTIMONIALS) so there is one source of truth.
 const reviewsLd = TESTIMONIALS.map((testimonial) => ({
 	"@context": "https://schema.org",
 	"@type": "Review",
-	itemReviewed: { "@type": "Organization", name: "Bread Cooperative" },
+	itemReviewed: { "@id": ORGANIZATION_ID },
 	author: {
 		"@type": "Person",
 		name: testimonial.name,
@@ -72,14 +54,14 @@ const breadcrumbLd = {
 	],
 };
 
-const servicesJsonLd = [servicesLd, ...reviewsLd, breadcrumbLd];
+const pageJsonLd = [...servicesJsonLd(), ...reviewsLd, breadcrumbLd];
 
 const Page = () => {
 	return (
 		<div className="min-h-screen overflow-x-hidden bg-paper-main flex flex-col">
 			<script
 				type="application/ld+json"
-				dangerouslySetInnerHTML={{ __html: JSON.stringify(servicesJsonLd) }}
+				dangerouslySetInnerHTML={{ __html: JSON.stringify(pageJsonLd) }}
 			/>
 			<Navbar static />
 			<main>
@@ -88,6 +70,7 @@ const Page = () => {
 				<IndustryClients />
 				<Testimonials />
 				<HowWeDeliver />
+				<FAQ />
 				<FinalCTA />
 			</main>
 			<Footer />

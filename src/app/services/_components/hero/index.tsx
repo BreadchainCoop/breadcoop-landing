@@ -2,12 +2,14 @@ import { Body, Heading1 } from "@breadcoop/ui";
 import Image from "next/image";
 import RotatingAudience from "./rotating-audience";
 import HeroLinks from "./links";
+import { PORTFOLIO } from "@/data/services";
 
-/* TODO: confirm real stats */
+// Sourced: org repos and old site (2021); docs.bread.coop/portfolio entry
+// count; Solidarity Fund TVL from the 2025 Wrapped post.
 const STATS = [
-	{ value: "10+", label: "Years building for web3" },
-	{ value: "10+", label: "Projects overall" },
-	{ value: "20+", label: "Countries" },
+	{ value: "2021", label: "Building since" },
+	{ value: `${Object.keys(PORTFOLIO).length}`, label: "Projects in our portfolio" },
+	{ value: "$440k+", label: "Solidarity Fund TVL" },
 ];
 
 const Hero = () => {
