@@ -73,6 +73,7 @@ export const metadata: Metadata = {
 const organizationLd = {
   "@context": "https://schema.org",
   "@type": "Organization",
+  "@id": "https://bread.coop/#organization",
   name: "Bread Cooperative",
   legalName: "Bread Cooperative DAO LLC",
   url: "https://bread.coop",
