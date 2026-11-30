@@ -1,5 +1,4 @@
 import type { MetadataRoute } from "next";
-import { SERVICE_CATEGORIES, categoryPath } from "@/data/services";
 
 const BASE_URL = "https://bread.coop";
 
@@ -14,12 +13,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.8,
     },
-    ...SERVICE_CATEGORIES.map((category) => ({
-      url: `${BASE_URL}${categoryPath(category.slug)}`,
-      lastModified,
-      changeFrequency: "monthly" as const,
-      priority: 0.7,
-    })),
     {
       url: `${BASE_URL}/stacks`,
       lastModified,

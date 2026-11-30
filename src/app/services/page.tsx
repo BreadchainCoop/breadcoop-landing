@@ -12,7 +12,7 @@ import FinalCTA from "./_components/final-cta";
 import Testimonials, { TESTIMONIALS } from "./_components/testimonials";
 
 const description =
-	"Worker-owned development cooperative. Software and smart contract development, community finance infrastructure, websites, mobile apps and content, and advisory, education and support. Trusted by the Ethereum Foundation, Stellar, Optimism and European Commission-funded projects.";
+	"Worker-owned development cooperative. Smart contracts, token economics and AI agents; stablecoins, community currencies, crowdfunding and mutual aid platforms; websites, apps, design and content; consulting, workshops and support. Trusted by the Ethereum Foundation, Stellar, Optimism and European Commission-funded projects.";
 
 export const metadata: Metadata = {
 	title: "Services",
