@@ -1,6 +1,6 @@
 import { Body, Heading2, Heading3 } from "@breadcoop/ui";
 import Image from "next/image";
-import { OFFERINGS, PRINCIPLES, formatPrice } from "@/data/services";
+import { ENGAGEMENTS, PRINCIPLES, formatPrice } from "@/data/services";
 import CTA from "./cta";
 
 const HowWeDeliver = () => {
@@ -44,7 +44,7 @@ const HowWeDeliver = () => {
 				</div>
 
 				<div className="mt-16 grid gap-12 tablet:grid-cols-3 tablet:gap-16">
-					{OFFERINGS.map((offering) => (
+					{ENGAGEMENTS.map((offering) => (
 						<div
 							key={offering.slug}
 							id={offering.slug}
@@ -66,12 +66,10 @@ const HowWeDeliver = () => {
 								bold
 								className="text-orange-0 text-2xl leading-none"
 							>
-								{offering.price
-									? formatPrice(offering.price)
-									: "Quoted after discovery"}
+								{formatPrice(offering.price)}
 							</Body>
 							<Body className="text-paper-main">
-								<strong>{offering.format}.</strong>{" "}
+								<strong>{offering.duration}.</strong>{" "}
 								{offering.bestFor}
 							</Body>
 							<ul className="list-disc pl-5 text-paper-main">
@@ -81,11 +79,9 @@ const HowWeDeliver = () => {
 									</li>
 								))}
 							</ul>
-							{offering.priceNote && (
-								<Body className="text-orange-0">
-									{offering.priceNote}
-								</Body>
-							)}
+							<Body className="text-orange-0">
+								{offering.outcome}
+							</Body>
 						</div>
 					))}
 				</div>
