@@ -3,15 +3,16 @@
 import { XIcon } from "@phosphor-icons/react";
 import { useEffect, useRef, type ReactNode } from "react";
 
-export const dialogId = (slug: string) => `d-${slug}`;
-
 /**
- * Full service description in a native <dialog>. The content is rendered on
- * the server, so it is in the page HTML on load (and crawled with the page);
- * this component only opens and closes it. #<slug> in the URL opens it, so
- * every service has a shareable link.
+ * A category overview or a service description in a native <dialog>. The
+ * content is rendered on the server, so it is in the page HTML on load (and
+ * backs the page's JSON-LD); this component only opens and closes it.
+ *
+ * The URL hash drives it: #<slug> opens the dialog, so every category and
+ * service has a shareable link, and links between dialogs are plain
+ * `href="#<slug>"` anchors.
  */
-export const ServiceDialog = ({
+const HashDialog = ({
 	slug,
 	labelledBy,
 	children,
@@ -28,7 +29,10 @@ export const ServiceDialog = ({
 
 		const syncWithHash = () => {
 			const open = window.location.hash === `#${slug}`;
-			if (open && !dialog.open) dialog.showModal();
+			if (open && !dialog.open) {
+				dialog.showModal();
+				dialog.scrollTop = 0;
+			}
 			if (!open && dialog.open) dialog.close();
 		};
 		// Clear the hash when closed with Esc, the close button or the backdrop
@@ -54,7 +58,7 @@ export const ServiceDialog = ({
 	return (
 		<dialog
 			ref={ref}
-			id={dialogId(slug)}
+			id={`d-${slug}`}
 			aria-labelledby={labelledBy}
 			// A click on the backdrop lands on the dialog element itself
 			onClick={(event) => {
@@ -63,7 +67,7 @@ export const ServiceDialog = ({
 			}}
 			className="m-auto w-[min(44rem,calc(100vw-1.5rem))] max-h-[calc(100dvh-2rem)] overflow-y-auto overscroll-contain border border-surface-ink bg-paper-main p-0 text-surface-ink shadow-[4px_4px_0px_0px_black] backdrop:bg-surface-ink/60"
 		>
-			<div className="relative flex flex-col gap-5 p-6 tablet:p-8">
+			<div className="relative flex flex-col gap-4 p-6 tablet:p-8">
 				<form method="dialog" className="absolute right-3 top-3">
 					<button
 						aria-label="Close"
@@ -78,22 +82,4 @@ export const ServiceDialog = ({
 	);
 };
 
-/** "Read more" on a service card: opens its dialog by setting the hash. */
-export const OpenServiceButton = ({
-	slug,
-	label,
-	children,
-}: {
-	slug: string;
-	label: string;
-	children: ReactNode;
-}) => (
-	<a
-		href={`#${slug}`}
-		aria-haspopup="dialog"
-		aria-label={label}
-		className="border border-surface-ink bg-paper-main px-4 py-1 shadow-[2px_2px_0px_0px_black] text-surface-ink hover:bg-paper-2 transition-colors"
-	>
-		{children}
-	</a>
-);
+export default HashDialog;
