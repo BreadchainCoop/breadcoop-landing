@@ -73,6 +73,7 @@ export const metadata: Metadata = {
 const organizationLd = {
   "@context": "https://schema.org",
   "@type": "Organization",
+  "@id": "https://bread.coop/#organization",
   name: "Bread Cooperative",
   legalName: "Bread Cooperative DAO LLC",
   url: "https://bread.coop",
@@ -81,6 +82,8 @@ const organizationLd = {
   foundingDate: "2022",
   description:
     "A worker-owned software development cooperative building tools for financial solidarity",
+  // Declared on /services (src/data/services.ts servicesJsonLd)
+  hasOfferCatalog: { "@id": "https://bread.coop/services#catalog" },
   sameAs: [
     "https://github.com/BreadchainCoop",
     "https://x.com/breadcoop",

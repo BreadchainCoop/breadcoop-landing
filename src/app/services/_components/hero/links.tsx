@@ -4,7 +4,7 @@ import { LINKS } from "@/constants/links";
 import { LiftedButton } from "@breadcoop/ui";
 import Link from "next/link";
 import React from "react";
-import { ArrowDownIcon, ArrowUpRightIcon } from "@phosphor-icons/react/ssr";
+import { ArrowUpRightIcon } from "@phosphor-icons/react/ssr";
 
 const HeroLinks = () => {
 	return (
@@ -21,16 +21,19 @@ const HeroLinks = () => {
 					<span>Start a project</span>
 				</LiftedButton>
 			</Link>
-			<div className="hidden md:block">
+			<Link
+				href={LINKS.portfolio}
+				target="_blank"
+				rel="noopener noreferrer"
+			>
 				<LiftedButton
 					preset="secondary"
 					className="h-14 w-full md:w-[12.5rem]"
-					rightIcon={<ArrowDownIcon />}
-					scrollTo="what-we-develop"
+					rightIcon={<ArrowUpRightIcon />}
 				>
 					<span>Our work</span>
 				</LiftedButton>
-			</div>
+			</Link>
 		</div>
 	);
 };

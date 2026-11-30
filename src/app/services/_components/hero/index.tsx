@@ -2,12 +2,14 @@ import { Body, Heading1 } from "@breadcoop/ui";
 import Image from "next/image";
 import RotatingAudience from "./rotating-audience";
 import HeroLinks from "./links";
+import { PORTFOLIO } from "@/data/services";
 
-/* TODO: confirm real stats */
+// Sourced: org repos and old site (2021); docs.bread.coop/portfolio entry
+// count; Solidarity Fund TVL from the 2025 Wrapped post.
 const STATS = [
-	{ value: "10+", label: "Years building for web3" },
-	{ value: "10+", label: "Projects overall" },
-	{ value: "20+", label: "Countries" },
+	{ value: "2021", label: "Building since" },
+	{ value: `${Object.keys(PORTFOLIO).length}`, label: "Projects in our portfolio" },
+	{ value: "$440k+", label: "Solidarity Fund TVL" },
 ];
 
 const Hero = () => {
@@ -42,13 +44,13 @@ const Hero = () => {
 								<HeroLinks />
 
 								{/* Stats proof strip */}
-								<div className="mt-10 flex gap-10">
+								<div className="mt-10 flex flex-wrap gap-x-10 gap-y-6">
 									{STATS.map((stat) => (
 										<div
 											key={stat.label}
-											className="max-w-[7.5rem]"
+											className="max-w-[9rem]"
 										>
-											<p className="font-breadDisplay font-[900] tracking-tight text-primary-orange text-4xl leading-10">
+											<p className="font-breadDisplay font-[900] tracking-tight whitespace-nowrap text-primary-orange text-4xl leading-10">
 												{stat.value}
 											</p>
 											<Body className="mt-2 text-paper-main">
