@@ -5,12 +5,12 @@ export const dynamic = "force-static";
 
 const body = `# Bread Cooperative
 
-> A worker-owned software development cooperative building tools for financial solidarity. We design and build smart contracts, stablecoins and community finance protocols, Web3 apps, private messaging bots and AI assistants, and we run the $BREAD engine and Solidarity Fund.
+> A worker-owned software development cooperative building tools for financial solidarity. We build software and smart contracts, community finance infrastructure, and websites, mobile apps and content, and we offer advisory, education and support. We also run the $BREAD engine and Solidarity Fund.
 
 ## Pages
 
 - [Home](https://bread.coop/): Bread Cooperative — financial tools today, solidarity forever.
-- [Services](https://bread.coop/services): What we build for clients, how we work, and what it costs.
+- [Services](https://bread.coop/services): What we build for clients, how we work, and what it costs. One page per service category is listed under Services below.
 - [Solidarity Fund](https://bread.coop/solidarity-fund): Bake $BREAD, generate yield, and vote to direct it to member projects.
 - [Stacks](https://bread.coop/stacks): Onchain savings circles (ROSCAs) for trusted groups.
 

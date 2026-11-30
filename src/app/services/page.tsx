@@ -5,13 +5,14 @@ import Hero from "./_components/hero";
 import WhatWeCanDevelop from "./_components/what-we-can-develop";
 import FAQ from "./_components/faq";
 import { ORGANIZATION_ID, servicesJsonLd } from "@/data/services";
+import JsonLd from "@/components/json-ld";
 import IndustryClients from "./_components/industry-clients";
 import HowWeDeliver from "./_components/how-we-deliver";
 import FinalCTA from "./_components/final-cta";
 import Testimonials, { TESTIMONIALS } from "./_components/testimonials";
 
 const description =
-	"Worker-owned development cooperative. Smart contract development, stablecoins and community finance protocols, Web3 app design and frontend, private messaging bots and AI assistants, workshops and technical writing. Trusted by the Ethereum Foundation, Stellar, Optimism and European Commission-funded projects.";
+	"Worker-owned development cooperative. Software and smart contract development, community finance infrastructure, websites, mobile apps and content, and advisory, education and support. Trusted by the Ethereum Foundation, Stellar, Optimism and European Commission-funded projects.";
 
 export const metadata: Metadata = {
 	title: "Services",
@@ -59,10 +60,7 @@ const pageJsonLd = [...servicesJsonLd(), ...reviewsLd, breadcrumbLd];
 const Page = () => {
 	return (
 		<div className="min-h-screen overflow-x-hidden bg-paper-main flex flex-col">
-			<script
-				type="application/ld+json"
-				dangerouslySetInnerHTML={{ __html: JSON.stringify(pageJsonLd) }}
-			/>
+			<JsonLd data={pageJsonLd} />
 			<Navbar static />
 			<main>
 				<Hero />
