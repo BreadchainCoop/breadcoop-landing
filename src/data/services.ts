@@ -825,7 +825,8 @@ export function servicesJsonLd() {
 		"@type": "OfferCatalog",
 		"@id": CATALOG_ID,
 		name: "Bread Cooperative services",
-		provider,
+		// Linked to the Organization by its hasOfferCatalog (src/app/layout.tsx);
+		// OfferCatalog has no provider property.
 		itemListElement: ENGAGEMENTS.map(engagementLd),
 	};
 
