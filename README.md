@@ -24,14 +24,11 @@ cp .env.example .env
 | Variable | Description |
 | --- | --- |
 | `NEXT_PUBLIC_GOOGLE_ANALYTICS_ID` | Google Analytics measurement ID |
-| `DUNE_API_KEY` | API key for querying Dune Analytics |
-| `BREAD_TVL_QUERY_ID` | Dune query ID used by `/api/bread-tvl` |
-| `BREADCHAIN_PROJECTS_QUERY_ID` | Dune query ID used by `/api/breadchain-projects` |
-| `TOTAL_BREAD_QUERY_ID` | Dune query ID used by `/api/total-bread` |
+| `GNOSIS_RPC_URL` | Optional. Gnosis RPC used by the on-chain stats routes (defaults to `https://rpc.gnosischain.com`) |
 
 ## Project structure
 
-- `src/app` — Next.js App Router pages: the homepage, `services`, `solidarity-fund`, `stacks`, and API routes under `src/app/api` that proxy Dune Analytics queries.
+- `src/app` — Next.js App Router pages: the homepage, `services`, `solidarity-fund`, `stacks`, and API routes under `src/app/api` that read Solidarity Fund stats from Gnosis Chain.
 - `src/components` — Shared UI components (Navbar, Footer, Subscribe, SolidarityTools, CooperativeServices, etc.).
 - `src/hooks`, `src/lib`, `src/util`, `src/providers`, `src/constants` — Shared hooks, data-fetching helpers, utilities, providers, and constants.
 - `src/stories` — Storybook stories for shared components.

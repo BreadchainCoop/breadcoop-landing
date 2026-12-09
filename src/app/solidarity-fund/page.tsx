@@ -10,8 +10,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { LINKS } from "@/constants/links";
 import { HowItWorksVideo } from "@/components/how-it-works-video";
-import { useTotalBread } from "@/hooks/use-total-bread";
-import { useBreadTvl } from "@/hooks/use-bread-tvl";
+import { useTotalDistributed } from "@/hooks/use-total-distributed";
+import { useBreadSupply } from "@/hooks/use-bread-supply";
 import { formatSupply } from "@/util/formatter";
 import {
   LiftedButton,
@@ -148,15 +148,15 @@ function ProjectCard({ project }: ProjectCardProps) {
 
 // Stats Section Component
 function StatsSection() {
-  const totalBread = useTotalBread();
-  const breadTvl = useBreadTvl();
+  const totalDistributed = useTotalDistributed();
+  const breadSupply = useBreadSupply();
 
   const stats = [
     {
-      number: totalBread.data
-        ? formatSupply(totalBread.data)
-        : totalBread.error
-        ? "43,000+"
+      number: totalDistributed.data
+        ? formatSupply(totalDistributed.data)
+        : totalDistributed.error
+        ? "65,000+"
         : "...",
       numberText: "USD",
       title: "Total distributed",
@@ -168,10 +168,10 @@ function StatsSection() {
       caption: "",
     },
     {
-      number: breadTvl.data
-        ? formatSupply(breadTvl.data)
-        : breadTvl.error
-        ? "450,000+"
+      number: breadSupply.data
+        ? formatSupply(breadSupply.data)
+        : breadSupply.error
+        ? "340,000+"
         : "...",
       title: "$BREAD in existence",
       caption: "*1 $BREAD is always equal to 1 USD",

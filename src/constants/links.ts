@@ -1,7 +1,7 @@
 export const LINKS = {
 	contributorForm:
 		"https://docs.google.com/forms/d/e/1FAIpQLSfOWubPChHH14LpV4GwgXrrot0Smqd1rmypN4MEULdw7n1o4g/viewform",
-	dashboard: "https://dune.com/bread_cooperative/solidarity",
+	dashboard: "https://gnosisscan.io/token/0xa555d5344f6FB6c65da19e403Cb4c1eC4a1a5Ee3",
 	discord: "https://discord.com/invite/zmNqsHRHDa",
 	docs: "https://docs.bread.coop",
 	docsBreadToken: "https://docs.bread.coop/about/bread-token",
