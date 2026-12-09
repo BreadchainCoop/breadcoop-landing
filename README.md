@@ -24,11 +24,11 @@ cp .env.example .env
 | Variable | Description |
 | --- | --- |
 | `NEXT_PUBLIC_GOOGLE_ANALYTICS_ID` | Google Analytics measurement ID |
-| `GNOSIS_RPC_URL` | Optional. Gnosis RPC used by the on-chain stats routes (defaults to `https://rpc.gnosischain.com`) |
+| `NEXT_PUBLIC_FUND_STATS_URL` | Optional. Stats endpoint for the Solidarity Fund numbers (defaults to `https://fund.bread.coop/api/stats`) |
 
 ## Project structure
 
-- `src/app` — Next.js App Router pages: the homepage, `services`, `solidarity-fund`, `stacks`, and API routes under `src/app/api` that read Solidarity Fund stats from Gnosis Chain.
+- `src/app` — Next.js App Router pages: the homepage, `services`, `solidarity-fund`, and `stacks`. Solidarity Fund stats come from the fund app's `/api/stats` endpoint.
 - `src/components` — Shared UI components (Navbar, Footer, Subscribe, SolidarityTools, CooperativeServices, etc.).
 - `src/hooks`, `src/lib`, `src/util`, `src/providers`, `src/constants` — Shared hooks, data-fetching helpers, utilities, providers, and constants.
 - `src/stories` — Storybook stories for shared components.
