@@ -24,14 +24,11 @@ cp .env.example .env
 | Variable | Description |
 | --- | --- |
 | `NEXT_PUBLIC_GOOGLE_ANALYTICS_ID` | Google Analytics measurement ID |
-| `DUNE_API_KEY` | API key for querying Dune Analytics |
-| `BREAD_TVL_QUERY_ID` | Dune query ID used by `/api/bread-tvl` |
-| `BREADCHAIN_PROJECTS_QUERY_ID` | Dune query ID used by `/api/breadchain-projects` |
-| `TOTAL_BREAD_QUERY_ID` | Dune query ID used by `/api/total-bread` |
+| `NEXT_PUBLIC_FUND_STATS_URL` | Optional. Stats endpoint for the Solidarity Fund numbers (defaults to `https://fund.bread.coop/api/stats`) |
 
 ## Project structure
 
-- `src/app` — Next.js App Router pages: the homepage, `services`, `solidarity-fund`, `stacks`, and API routes under `src/app/api` that proxy Dune Analytics queries.
+- `src/app` — Next.js App Router pages: the homepage, `services`, `solidarity-fund`, and `stacks`. Solidarity Fund stats come from the fund app's `/api/stats` endpoint.
 - `src/components` — Shared UI components (Navbar, Footer, Subscribe, SolidarityTools, CooperativeServices, etc.).
 - `src/hooks`, `src/lib`, `src/util`, `src/providers`, `src/constants` — Shared hooks, data-fetching helpers, utilities, providers, and constants.
 - `src/stories` — Storybook stories for shared components.

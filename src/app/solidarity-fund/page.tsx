@@ -10,8 +10,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { LINKS } from "@/constants/links";
 import { HowItWorksVideo } from "@/components/how-it-works-video";
-import { useTotalBread } from "@/hooks/use-total-bread";
-import { useBreadTvl } from "@/hooks/use-bread-tvl";
+import { statText, useBreadStats } from "@/hooks/use-bread-stats";
 import { formatSupply } from "@/util/formatter";
 import {
   LiftedButton,
@@ -148,16 +147,12 @@ function ProjectCard({ project }: ProjectCardProps) {
 
 // Stats Section Component
 function StatsSection() {
-  const totalBread = useTotalBread();
-  const breadTvl = useBreadTvl();
+  const breadStats = useBreadStats();
+  const statsSettled = !breadStats.isPending;
 
   const stats = [
     {
-      number: totalBread.data
-        ? formatSupply(totalBread.data)
-        : totalBread.error
-        ? "43,000+"
-        : "...",
+      number: statText(breadStats.data?.distributed, statsSettled, formatSupply, "65,000+"),
       numberText: "USD",
       title: "Total distributed",
       caption: "Since the launch of the fund",
@@ -168,11 +163,7 @@ function StatsSection() {
       caption: "",
     },
     {
-      number: breadTvl.data
-        ? formatSupply(breadTvl.data)
-        : breadTvl.error
-        ? "450,000+"
-        : "...",
+      number: statText(breadStats.data?.breadSupply, statsSettled, formatSupply, "340,000+"),
       title: "$BREAD in existence",
       caption: "*1 $BREAD is always equal to 1 USD",
     },

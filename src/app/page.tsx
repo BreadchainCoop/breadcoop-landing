@@ -24,13 +24,14 @@ import {
 } from "@phosphor-icons/react/ssr";
 import Image from "next/image";
 import Link from "next/link";
-import { useTotalBread } from "@/hooks/use-total-bread";
+import { statText, useBreadStats } from "@/hooks/use-bread-stats";
 import { formatSupply } from "@/util/formatter";
 import { TOTAL_PROJECTS } from "@/util/projects";
 
 // Stats Section Component
 function StatsSection() {
-  const totalBread = useTotalBread();
+  const breadStats = useBreadStats();
+  const statsSettled = !breadStats.isPending;
 
   const stats = [
     {
@@ -48,11 +49,7 @@ function StatsSection() {
       buttonLink: "/solidarity-fund#projects",
     },
     {
-      number: totalBread.data
-        ? formatSupply(totalBread.data)
-        : totalBread.error
-        ? "43,000+"
-        : "...",
+      number: statText(breadStats.data?.distributed, statsSettled, formatSupply, "65,000+"),
       numberText: "USD",
       caption: "",
       title: "Total distributed towards solidarity since launch",

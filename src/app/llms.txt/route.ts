@@ -22,7 +22,7 @@ ${servicesMarkdown()}
 - [Portfolio](${PORTFOLIO_URL}): Case studies of what we've built, for clients and in-house.
 - [Solidarity Fund app](https://fund.bread.coop): The live Solidarity Fund application.
 - [Stacks app](https://stacks.bread.coop): The live Stacks application.
-- [Analytics dashboard](https://dune.com/bread_cooperative/solidarity): Onchain metrics for the Solidarity Fund.
+- [$BREAD on Gnosisscan](https://gnosisscan.io/token/0xa555d5344f6FB6c65da19e403Cb4c1eC4a1a5Ee3): Onchain data for the $BREAD token (supply, holders, transfers).
 
 ## Community
 
