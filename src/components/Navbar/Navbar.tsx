@@ -237,7 +237,7 @@ export function Navbar({ static: isStatic = false }: NavbarProps) {
           {/* Logo and Brand */}
           <div className="flex items-center gap-3">
             <Link className="flex items-center gap-2" href="/">
-              <div className="hidden md:block">
+              <div className="hidden lg:block">
                 <Logo
                   text={
                     isStatic || isScrolled || isNavbarHovered
@@ -246,7 +246,7 @@ export function Navbar({ static: isStatic = false }: NavbarProps) {
                   }
                 />
               </div>
-              <div className="block md:hidden">
+              <div className="block lg:hidden">
                 <Logo />
               </div>
             </Link>
