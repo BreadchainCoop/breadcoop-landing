@@ -9,7 +9,7 @@ import { PORTFOLIO } from "@/data/services";
 const STATS = [
 	{ value: "2021", label: "Building since" },
 	{ value: `${Object.keys(PORTFOLIO).length}`, label: "Projects in our portfolio" },
-	{ value: "$440k+", label: "Solidarity Fund TVL" },
+	{ value: "$440k+", label: "Held in the Solidarity Fund" },
 ];
 
 const Hero = () => {
@@ -37,8 +37,7 @@ const Hero = () => {
 							<div className="col-span-2 md:col-span-1">
 								<Body className="my-6 max-w-[30rem] text-2xl leading-snug text-paper-main xl:my-8">
 									We research, design, and ship real products,
-									from smart contracts to mobile apps. Fast,
-									and built to last.
+									from smart contracts to mobile apps.
 								</Body>
 
 								<HeroLinks />
