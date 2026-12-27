@@ -36,9 +36,9 @@ const HowWeDeliver = () => {
 							How we work
 						</Heading2>
 						<Body className="text-paper-main tablet:max-w-[31.625rem]">
-							One dedicated team from the cooperative, working in
-							the open from the first call to launch. Pick the way
-							in that fits where you are.
+							You&apos;ll have one team from the cooperative, working
+							in the open from the first call to launch. Pick the
+							option that fits where you are.
 						</Body>
 					</div>
 				</div>

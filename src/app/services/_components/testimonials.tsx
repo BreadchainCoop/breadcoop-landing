@@ -36,7 +36,7 @@ const Testimonials = () => {
 		<Section>
 			<OverlappedHeading
 				title="READ WHAT THEY SAY"
-				subTitle="What our clients think"
+				subTitle="What our clients and partners think"
 				titleClassName="text-primary-orange text-right"
 				subTitleClassName="text-left mr-auto ml-0"
 			/>

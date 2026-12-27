@@ -54,8 +54,8 @@ const IndustryClients = () => {
 	return (
 		<Section>
 			<OverlappedHeading
-				title="WORKED WITH THE BEST"
-				subTitle="View our clients"
+				title="WHO WE'VE WORKED WITH"
+				subTitle="Clients, funders and partners"
 				titleClassName="text-primary-orange"
 			/>
 			<div className="grid grid-cols-2 gap-6 pt-6 tablet:grid-cols-3 xl:grid-cols-5">
