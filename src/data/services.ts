@@ -143,8 +143,8 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
 			{
 				slug: "smart-contract-development",
 				name: "Smart Contract Development",
-				summary: "Secure, tested contracts for Ethereum, EVM chains and Stellar, deployed and kept running.",
-				intro: "We write, test and deploy smart contracts for Ethereum and other EVM chains, and Soroban contracts on Stellar. Every repo ships with automated tests and a deployment pipeline, and is open source by default.",
+				summary: "Tested contracts for Ethereum, other EVM chains and Stellar, deployed and kept running.",
+				intro: "We write, test and deploy smart contracts for Ethereum and other EVM chains, and Soroban contracts on Stellar. Every project ships with automated tests and a deployment pipeline, and is open source by default.",
 				sections: [{ items: [
 					{
 						name: "Contract development",
@@ -156,7 +156,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
 					},
 					{
 						name: "Restaking and offchain compute",
-						description: "EigenLayer AVSs with Rust operator nodes, and heavy computation settled onchain, as in Gas Killer.",
+						description: "EigenLayer AVSs with Rust operator nodes, and heavy computation run offchain and settled onchain.",
 					},
 					{
 						name: "Deployment and automation",
@@ -176,7 +176,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
 				slug: "protocol-token-economics",
 				name: "Protocol & Token Economics",
 				summary: "How your protocol or token works economically, designed and modelled before it's built.",
-				intro: "We design how a protocol or token works economically: supply and issuance, incentives, fees and where the yield goes. Then we model it, so the numbers hold before anything is deployed.",
+				intro: "We design how a protocol or token works economically: supply and issuance, incentives, fees and where the yield goes. Then we model it, so you can see how the numbers behave before anything is deployed.",
 				sections: [{ items: [
 					{
 						name: "Token design",
@@ -210,7 +210,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
 					},
 					{
 						name: "Private hosting",
-						description: "Trusted execution environments that even their operators can't read.",
+						description: "Hardware-isolated hosting, so even the people running the bot can't read your messages.",
 					},
 				] }],
 				delivery: ["custom-build", "retainer"],
@@ -221,8 +221,8 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
 	{
 		slug: "community-finance",
 		name: "Community Finance Infrastructure",
-		summary: "We coordinate the design and build of solidarity finance tools: the economics, and the software and apps that run them.",
-		intro: "We help communities create their own money and shared funds. Most projects need a currency or funding model, contracts and an app, so we coordinate the design and bring in our software and web teams to build it.",
+		summary: "We design and build tools that help communities save, fund projects and pay each other, from the economics to the app.",
+		intro: "We help communities create their own money and shared funds. Most projects need a currency or funding model, contracts and an app, and we take care of all three.",
 		goodFor: "Cooperatives, community groups, NGOs and local currency initiatives.",
 		category: "Development service",
 		relatedTo: ["software-smart-contracts", "websites-apps-content"],
@@ -230,8 +230,8 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
 			{
 				slug: "stablecoin-community-currency-development",
 				name: "Stablecoin & Community Currency Development",
-				summary: "Yield-backed stablecoins and community currencies, from the design to the app people use.",
-				intro: "We design and build stablecoins and community currencies whose collateral earns yield for the community, while holders keep their principal.",
+				summary: "Stablecoins and community currencies whose collateral earns yield, from the design to the app people use.",
+				intro: "We design and build stablecoins and community currencies whose collateral earns yield for the community.",
 				sections: [{ items: [
 					{
 						name: "Currency design",
@@ -262,11 +262,11 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
 				slug: "crowdfunding-mutual-aid-platforms",
 				name: "Crowdfunding & Mutual Aid Platforms",
 				summary: "Crowdfunding, savings circles and mutual aid funds, with the group's rules written into code.",
-				intro: "Groups that pool money run on trust. We write the group's rules into contracts and apps, so no single person holds the pot and members anywhere can take part.",
+				intro: "We write your group's rules into contracts and apps, so no single person holds the pot and members anywhere can take part.",
 				sections: [{ items: [
 					{
 						name: "Crowdfunding from interest",
-						description: "Backers keep their deposit, and the yield funds the goal.",
+						description: "Backers can withdraw their deposit, and only the interest goes to the goal.",
 					},
 					{
 						name: "Savings circles",
@@ -295,7 +295,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
 				slug: "website-app-development",
 				name: "Website & App Development",
 				summary: "Fast, accessible websites and web and mobile apps, connected to blockchains where it helps.",
-				intro: "We build websites and web and mobile apps that load fast and work for everyone. Where it helps, they connect to blockchains and crypto wallets, so people keep control of their own money and data.",
+				intro: "We build websites and web and mobile apps that are fast and accessible. Where it helps, they connect to blockchains and crypto wallets, so people keep control of their own money and data.",
 				sections: [{ items: [
 					{
 						name: "Websites",
@@ -317,7 +317,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
 				slug: "ux-ui-design",
 				name: "UX & UI Design",
 				summary: "User research and interface design for products people can actually use, including crypto products.",
-				intro: "We research how people will use your product, then design the flows and interfaces and test them with prototypes. We're used to crypto products, where clear design matters most.",
+				intro: "We research how people will use your product, then design the flows and interfaces and test them with prototypes. We've worked on crypto products too.",
 				sections: [{ items: [
 					{
 						name: "User research",
@@ -358,7 +358,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
 	{
 		slug: "advisory-education-support",
 		name: "Advisory, Education & Support",
-		summary: "Advice, learning and support that leave your team and community able to run what's built.",
+		summary: "Advice, training and support, so your team and community can run what's built.",
 		intro: "We help teams decide what to build, teach communities how these tools work, and keep live products running.",
 		goodFor: "Teams making technical decisions, communities learning together, and live products that need care.",
 		category: "Facilitation",
@@ -366,7 +366,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
 			{
 				slug: "web3-blockchain-consulting",
 				name: "Web3 & Blockchain Consulting",
-				summary: "Independent advice on architecture, technology choices and existing code.",
+				summary: "Advice on architecture, technology choices and existing code.",
 				intro: "We help you make technical decisions before and during a build, and review what you already have.",
 				sections: [{ items: [
 					{
@@ -390,7 +390,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
 				name: "Workshops, Training & Talks",
 				summary: "Crypto, money design and facilitation workshops for co-ops, DAOs and community groups, 1:1 or in small groups, plus talks for your event.",
 				intro: "We build tools for money and collective organising, and we teach how they work. Sessions are practical and conversational, 1:1 or in small groups, for people who are curious, getting organised with others, or ready to contribute. We also speak at and programme events.",
-				headline: "Money, coordination and the cryptoleft: learn with us",
+				headline: "Money, coordination and crypto: learn with us",
 				sections: [
 					{
 						heading: "New to crypto and money design",
@@ -419,7 +419,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
 					},
 					{
 						heading: "Talks and events",
-						audience: "Conferences, festivals and gatherings on cooperative finance and post-capitalist tools.",
+						audience: "Conferences, festivals and gatherings on cooperative finance and community money.",
 						items: [
 							{ name: "Talks and panels", description: "Speakers and moderators for your event." },
 							{ name: "Event programmes", description: "Curated tracks and side events, from planning to running on the day." },
@@ -466,11 +466,11 @@ export const ENGAGEMENTS: Engagement[] = [
 			currency: "USD",
 		},
 		duration: "About 2 weeks",
-		description: "A short, paid engagement to agree on what to build before anyone commits to it. We work through your goals with you over a few sessions. If you go ahead, the fee is credited toward the build.",
+		description: "A short, paid engagement to agree on what to build before anyone commits to it. We work through your goals with you over a few sessions. If you go ahead, we take the fee off the price of the build.",
 		expect: [
 			"A written scope and technical plan",
 			"A clickable prototype",
-			"A fixed quote for the build",
+			"A quote for the build",
 		],
 	},
 	{
@@ -482,10 +482,9 @@ export const ENGAGEMENTS: Engagement[] = [
 			currency: "USD",
 		},
 		duration: "Timeline set by scope",
-		description: "We build an agreed scope for a fixed price, paid in milestones. You see working software at every milestone, and the code is yours, open source by default.",
+		description: "We build an agreed scope for a price we agree with you up front, paid in milestones. You see working software at every milestone, and the code is yours, open source by default.",
 		expect: [
-			"A fixed price and milestone plan before work starts",
-			"A demo and review at each milestone",
+			"A price and milestone plan before work starts",
 			"Launch, handover docs and a support window after launch",
 		],
 	},
@@ -497,14 +496,12 @@ export const ENGAGEMENTS: Engagement[] = [
 			from: 450,
 			currency: "USD",
 			per: "month",
-			minimumMonths: 3,
 		},
-		duration: "Monthly, 3-month minimum",
+		duration: "Monthly",
 		description: "For live products and programmes. You reserve our time each month for development, fixes and support, and we plan the work with you every month.",
 		expect: [
-			"A monthly plan and progress report",
 			"Fixes, updates and monitoring",
-			"Small features without re-scoping",
+			"Small features without a new quote",
 		],
 	},
 ];
@@ -562,12 +559,12 @@ export const FAQ = [
 	{
 		question: "How long does a build take?",
 		answer:
-			"Weeks to months, depending on scope. A focused integration can ship in weeks; protocol and product builds usually run a season or more. Every engagement gets a quote after Discovery.",
+			"Weeks to months, depending on scope. A focused integration can ship in weeks; protocol and product builds usually take several months, and some have taken more than a year.",
 	},
 	{
 		question: "Do you work with organisations outside crypto?",
 		answer:
-			"Yes. We build for cooperatives, NGOs and cultural organisations, such as a euro-backed community currency for an artists' cooperative funded by Creative Europe. Blockchain is a tool, not a requirement.",
+			"Yes. We've built a euro-backed community currency for an international artists' cooperative as part of a Creative Europe project, and we've run webinars for NGOs. You don't need a blockchain project to work with us.",
 	},
 ];
 

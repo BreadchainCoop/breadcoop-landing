@@ -6,8 +6,8 @@ import { useEffect, useState } from "react";
    TODO: adjust the word list once the marketing .md arrives. */
 const AUDIENCES = [
 	"everyday humans",
-	"fast-moving startups",
-	"bold founders",
+	"startups",
+	"founders",
 	"communities",
 ];
 
