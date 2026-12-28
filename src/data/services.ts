@@ -462,7 +462,7 @@ export const ENGAGEMENTS: Engagement[] = [
 		name: "Discovery",
 		kind: "One-time",
 		price: {
-			from: 500,
+			from: 750,
 			currency: "USD",
 		},
 		duration: "About 2 weeks",
@@ -478,7 +478,7 @@ export const ENGAGEMENTS: Engagement[] = [
 		name: "Custom Build",
 		kind: "Project-based",
 		price: {
-			from: 1500,
+			from: 2000,
 			currency: "USD",
 		},
 		duration: "Timeline set by scope",
