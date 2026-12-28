@@ -22,10 +22,6 @@ const CLIENT_LOGOS = [
 		src: "/clients/stellar.svg",
 	},
 	{
-		name: "Deloitte",
-		src: "/clients/deloitte.svg",
-	},
-	{
 		name: "EigenCloud",
 		src: "/clients/eigencloud.svg",
 	},
