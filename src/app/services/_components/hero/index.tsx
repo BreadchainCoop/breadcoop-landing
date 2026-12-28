@@ -5,11 +5,12 @@ import HeroLinks from "./links";
 import { PORTFOLIO } from "@/data/services";
 
 // Sourced: org repos and old site (2021); docs.bread.coop/portfolio entry
-// count; Solidarity Fund TVL from the 2025 Wrapped post.
+// count; Solidarity Fund deposits are every BREAD mint on Gnosis since launch,
+// less yield minted to the distributor: $862,940 on 2026-12-28.
 const STATS = [
 	{ value: "2021", label: "Building since" },
 	{ value: `${Object.keys(PORTFOLIO).length}`, label: "Projects in our portfolio" },
-	{ value: "$440k+", label: "Held in the Solidarity Fund" },
+	{ value: "$860k+", label: "Total deposits in the Solidarity Fund" },
 ];
 
 const Hero = () => {
