@@ -12,7 +12,7 @@ import FinalCTA from "./_components/final-cta";
 import Testimonials, { TESTIMONIALS } from "./_components/testimonials";
 
 const description =
-	"We design and build smart contracts, AI agents, community currencies, websites and apps. We've worked with the Ethereum Foundation, Stellar and Optimism.";
+	"We design and build smart contracts, AI agents, community currencies, websites and apps. We also offer consulting, workshops and ongoing support.";
 
 export const metadata: Metadata = {
 	title: "Services",
