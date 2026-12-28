@@ -6,7 +6,7 @@
  *
  * Model: four service categories, each holding the services we provide. Each
  * service is delivered through one or more engagements (Discovery, Custom
- * Build, Retainer), or has its own pricing. Engagements describe how we work
+ * Build, Monthly Services), or has its own pricing. Engagements describe how we work
  * together; services describe what we deliver.
  *
  * Category slugs are shared with the docs Portfolio (`services` frontmatter in
@@ -49,7 +49,7 @@ export type CategorySlug =
 	| "websites-apps-content"
 	| "advisory-education-support";
 
-export type EngagementSlug = "discovery" | "custom-build" | "retainer";
+export type EngagementSlug = "discovery" | "custom-build" | "monthly-services";
 
 /** schema.org types a category's services produce (`serviceOutput`). */
 export type OutputType =
@@ -163,7 +163,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
 						description: "Verified deployments, and keepers that run scheduled contract calls.",
 					},
 				] }],
-				delivery: ["custom-build", "retainer"],
+				delivery: ["custom-build", "monthly-services"],
 				portfolio: [
 					"coopstable",
 					"gas-killer",
@@ -213,7 +213,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
 						description: "Hardware-isolated hosting, so even the people running the bot can't read your messages.",
 					},
 				] }],
-				delivery: ["custom-build", "retainer"],
+				delivery: ["custom-build", "monthly-services"],
 				portfolio: ["sigstack", "labor-fun", "telegram-onramp-bots"],
 			},
 		],
@@ -310,7 +310,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
 						description: "Sign-in with a wallet, payments and onchain data, in plain language for users.",
 					},
 				] }],
-				delivery: ["custom-build", "retainer"],
+				delivery: ["custom-build", "monthly-services"],
 				portfolio: ["crowdstake-fun", "safety-net", "stacks", "kohaku-extension"],
 			},
 			{
@@ -328,7 +328,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
 						description: "Flows, prototypes, interfaces and design systems.",
 					},
 				] }],
-				delivery: ["discovery", "custom-build", "retainer"],
+				delivery: ["discovery", "custom-build", "monthly-services"],
 				portfolio: ["kohaku-extension", "stacks"],
 			},
 			{
@@ -350,7 +350,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
 						description: "What to say, to whom, and where.",
 					},
 				] }],
-				delivery: ["custom-build", "retainer"],
+				delivery: ["custom-build", "monthly-services"],
 				portfolio: ["solidarity-fund"],
 			},
 		],
@@ -382,7 +382,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
 						description: "Helping your team adopt and integrate tools.",
 					},
 				] }],
-				delivery: ["discovery", "retainer"],
+				delivery: ["discovery", "monthly-services"],
 				portfolio: ["shared-visions-our-coop"],
 			},
 			{
@@ -449,7 +449,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
 						description: "Dependency updates, bug fixes and small improvements.",
 					},
 				] }],
-				delivery: ["retainer"],
+				delivery: ["monthly-services"],
 				portfolio: ["keepers"],
 			},
 		],
@@ -489,19 +489,19 @@ export const ENGAGEMENTS: Engagement[] = [
 		],
 	},
 	{
-		slug: "retainer",
-		name: "Retainer",
+		slug: "monthly-services",
+		name: "Monthly Services",
 		kind: "Ongoing support",
 		price: {
-			from: 450,
+			from: 50,
 			currency: "USD",
 			per: "month",
 		},
-		duration: "Monthly",
-		description: "For live products and programmes. You reserve our time each month for development, fixes and support, and we plan the work with you every month.",
+		duration: "Price set by scope",
+		description: "For live products and programmes. We agree on what you need each month, from monitoring and updates to fixes and new features, and the price depends on how much of that you want.",
 		expect: [
-			"Fixes, updates and monitoring",
-			"Small features without a new quote",
+			"Monitoring, updates and fixes",
+			"A scope and monthly price agreed before work starts",
 		],
 	},
 ];
