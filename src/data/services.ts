@@ -465,11 +465,10 @@ export const ENGAGEMENTS: Engagement[] = [
 			from: 750,
 			currency: "USD",
 		},
-		duration: "About 2 weeks",
-		description: "A short, paid engagement to agree on what to build before anyone commits to it. We work through your goals with you over a few sessions. If you go ahead, we take the fee off the price of the build.",
+		duration: "Timeline set by scope",
+		description: "Start here if you're still working out what to build. We talk through your goals and agree on a plan with you.",
 		expect: [
-			"A written scope and technical plan",
-			"A clickable prototype",
+			"A written plan",
 			"A quote for the build",
 		],
 	},
@@ -482,10 +481,10 @@ export const ENGAGEMENTS: Engagement[] = [
 			currency: "USD",
 		},
 		duration: "Timeline set by scope",
-		description: "We build an agreed scope for a price we agree with you up front, paid in milestones. You see working software at every milestone, and the code is yours, open source by default.",
+		description: "You know what you need, and we build it. We agree on the scope and price with you before work starts.",
 		expect: [
-			"A price and milestone plan before work starts",
-			"Launch, handover docs and a support window after launch",
+			"Working software",
+			"Handover docs",
 		],
 	},
 	{
@@ -498,10 +497,10 @@ export const ENGAGEMENTS: Engagement[] = [
 			per: "month",
 		},
 		duration: "Price set by scope",
-		description: "For live products and programmes. We agree on what you need each month, from monitoring and updates to fixes and new features, and the price depends on how much of that you want.",
+		description: "For ongoing work once something's live. We agree on what you need each month, and the price follows from that.",
 		expect: [
 			"Monitoring, updates and fixes",
-			"A scope and monthly price agreed before work starts",
+			"Small improvements",
 		],
 	},
 ];
