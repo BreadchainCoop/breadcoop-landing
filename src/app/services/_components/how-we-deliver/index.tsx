@@ -35,25 +35,20 @@ const HowWeDeliver = () => {
 						<Heading2 className="uppercase text-primary-orange">
 							How we work
 						</Heading2>
-						<Body className="text-paper-main tablet:max-w-[31.625rem]">
-							You&apos;ll have one team from the cooperative, working
-							in the open from the first call to launch. Pick the
-							option that fits where you are.
-						</Body>
 					</div>
 				</div>
 
 				{/*
-				 * One card per engagement: how we work together, what it costs
-				 * and what to expect. From tablet up the cards share row tracks
-				 * (subgrid), so the rows line up across the three columns.
+				 * One card per engagement: how we work together and what it
+				 * costs. From tablet up the cards share row tracks (subgrid), so
+				 * the rows line up across the three columns.
 				 */}
 				<div className="mt-16 grid gap-y-10 tablet:grid-cols-3 tablet:gap-x-12 tablet:gap-y-0">
 					{ENGAGEMENTS.map((engagement) => (
 						<article
 							key={engagement.slug}
 							id={engagement.slug}
-							className="relative isolate grid scroll-mt-24 gap-4 border-t border-surface-grey-2 pt-5 tablet:row-span-3 tablet:grid-rows-subgrid"
+							className="relative isolate grid scroll-mt-24 gap-4 border-t border-surface-grey-2 pt-5 tablet:row-span-2 tablet:grid-rows-subgrid"
 						>
 							{/* Brand detail, behind the text */}
 							<Image
@@ -64,9 +59,6 @@ const HowWeDeliver = () => {
 								className="pointer-events-none absolute right-0 top-4 -z-10 h-[7.5rem] w-[7.5rem] opacity-30 xl:h-[11.25rem] xl:w-[11.25rem]"
 							/>
 							<header>
-								<Body className="text-orange-0">
-									{engagement.kind}
-								</Body>
 								<Heading3 className="text-orange-1">
 									{engagement.name}
 								</Heading3>
@@ -76,31 +68,15 @@ const HowWeDeliver = () => {
 								>
 									{formatPrice(engagement.price)}
 								</Body>
-								<Body className="mt-1 text-paper-2">
-									{engagement.duration}
-								</Body>
 							</header>
 							<Body className="text-paper-main">
 								{engagement.description}
 							</Body>
-							<div>
-								<Body bold className="text-orange-1">
-									What to expect
-								</Body>
-								<ul className="mt-1 list-disc pl-5 text-paper-main">
-									{engagement.expect.map((item) => (
-										<li key={item}>{item}</li>
-									))}
-								</ul>
-							</div>
 						</article>
 					))}
 				</div>
-				<Body className="mt-8 text-paper-2">
-					All prices are starting prices.
-				</Body>
 
-				<ul className="mt-16 grid gap-6 border-t border-surface-grey-2 pt-10 tablet:grid-cols-3 tablet:gap-16">
+				<ul className="mt-16 grid gap-6 border-t border-surface-grey-2 pt-10 tablet:grid-cols-2 tablet:gap-16">
 					{PRINCIPLES.map((principle) => (
 						<li key={principle.title}>
 							<Body bold className="text-orange-1">

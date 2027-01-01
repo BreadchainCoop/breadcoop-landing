@@ -10,8 +10,7 @@ const FinalCTA = () => {
 					Let&apos;s work together
 				</Heading1>
 				<Body className="max-w-[55.375rem] text-surface-ink">
-					Tell us what you want to build, and we&apos;ll figure out
-					how to ship it together.
+					Tell us what you want to build.
 				</Body>
 
 				<CTA />
