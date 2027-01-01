@@ -1,4 +1,4 @@
-import { PORTFOLIO_URL, servicesMarkdown } from "@/data/services";
+import { servicesMarkdown } from "@/data/services";
 
 // Generated from src/data/services.ts so it can't drift from the Services page.
 export const dynamic = "force-static";
@@ -19,7 +19,6 @@ ${servicesMarkdown()}
 ## Docs & apps
 
 - [Documentation](https://docs.bread.coop): Manifesto, $BREAD token, voting power, and member-project guides.
-- [Portfolio](${PORTFOLIO_URL}): Case studies of what we've built, for clients and in-house.
 - [Solidarity Fund app](https://fund.bread.coop): The live Solidarity Fund application.
 - [Stacks app](https://stacks.bread.coop): The live Stacks application.
 - [$BREAD on Gnosisscan](https://gnosisscan.io/token/0xa555d5344f6FB6c65da19e403Cb4c1eC4a1a5Ee3): Onchain data for the $BREAD token (supply, holders, transfers).

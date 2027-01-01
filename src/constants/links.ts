@@ -15,7 +15,6 @@ export const LINKS = {
 	linkedin: "https://www.linkedin.com/company/bread-cooperative//",
 	newsletter: "http://paragraph.com/@breadcoop",
 	openCollective: "https://opencollective.com/bread-cooperative",
-	portfolio: "https://docs.bread.coop/portfolio/",
 	postCapitalistIdea: "https://form.typeform.com/to/opwqWG8j",
 	projectApplicationForm: "https://docs.bread.coop/organization/operational-annex/#member-projects",
 	services: "/services",
