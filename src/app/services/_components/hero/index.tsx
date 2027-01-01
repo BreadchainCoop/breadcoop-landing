@@ -2,14 +2,12 @@ import { Body, Heading1 } from "@breadcoop/ui";
 import Image from "next/image";
 import RotatingAudience from "./rotating-audience";
 import HeroLinks from "./links";
-import { PORTFOLIO } from "@/data/services";
 
-// Sourced: org repos and old site (2021); docs.bread.coop/portfolio entry
-// count; Solidarity Fund deposits are every BREAD mint on Gnosis since launch,
-// less yield minted to the distributor: $862,940 on 2026-12-28.
+// Sourced: org repos and old site (2021); Solidarity Fund deposits are every
+// BREAD mint on Gnosis since launch, less yield minted to the distributor:
+// $862,940 on 2026-12-28.
 const STATS = [
 	{ value: "2021", label: "Building since" },
-	{ value: `${Object.keys(PORTFOLIO).length}`, label: "Projects in our portfolio" },
 	{ value: "$860k+", label: "Total deposits in the Solidarity Fund" },
 ];
 
@@ -37,8 +35,8 @@ const Hero = () => {
 						<div className="grid grid-cols-2 items-start gap-4 xl:gap-12">
 							<div className="col-span-2 md:col-span-1">
 								<Body className="my-6 max-w-[30rem] text-2xl leading-snug text-paper-main xl:my-8">
-									We research, design, and ship real products,
-									from smart contracts to mobile apps.
+									We design and build products, from smart
+									contracts to mobile apps.
 								</Body>
 
 								<HeroLinks />

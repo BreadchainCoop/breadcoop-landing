@@ -21,19 +21,6 @@ const HeroLinks = () => {
 					<span>Start a project</span>
 				</LiftedButton>
 			</Link>
-			<Link
-				href={LINKS.portfolio}
-				target="_blank"
-				rel="noopener noreferrer"
-			>
-				<LiftedButton
-					preset="secondary"
-					className="h-14 w-full md:w-[12.5rem]"
-					rightIcon={<ArrowUpRightIcon />}
-				>
-					<span>Our work</span>
-				</LiftedButton>
-			</Link>
 		</div>
 	);
 };

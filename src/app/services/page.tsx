@@ -3,7 +3,6 @@ import { Footer } from "@/components/Footer/Footer";
 import { Navbar } from "@/components/Navbar/Navbar";
 import Hero from "./_components/hero";
 import WhatWeCanDevelop from "./_components/what-we-can-develop";
-import FAQ from "./_components/faq";
 import { ORGANIZATION_ID, servicesJsonLd } from "@/data/services";
 import JsonLd from "@/components/json-ld";
 import IndustryClients from "./_components/industry-clients";
@@ -55,7 +54,7 @@ const breadcrumbLd = {
 	],
 };
 
-const pageJsonLd = [...servicesJsonLd(), ...reviewsLd, breadcrumbLd];
+const pageJsonLd = [servicesJsonLd(), ...reviewsLd, breadcrumbLd];
 
 const Page = () => {
 	return (
@@ -68,7 +67,6 @@ const Page = () => {
 				<IndustryClients />
 				<Testimonials />
 				<HowWeDeliver />
-				<FAQ />
 				<FinalCTA />
 			</main>
 			<Footer />
