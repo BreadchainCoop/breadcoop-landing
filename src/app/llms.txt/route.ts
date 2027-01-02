@@ -9,7 +9,7 @@ const body = `# Bread Cooperative
 
 ## Pages
 
-- [Home](https://bread.coop/): Bread Cooperative — financial tools today, solidarity forever.
+- [Home](https://bread.coop/): Financial tools today, solidarity forever.
 - [Services](https://bread.coop/services): What we build for clients, how we work, and what it costs. Each category and service below has its own link on the page.
 - [Solidarity Fund](https://bread.coop/solidarity-fund): Bake $BREAD, generate yield, and vote to direct it to member projects.
 - [Stacks](https://bread.coop/stacks): Onchain savings circles (ROSCAs) for trusted groups.
