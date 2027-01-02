@@ -14,15 +14,8 @@ const STATS = [
 const Hero = () => {
 	return (
 		<section className="relative bg-surface-ink overflow-hidden">
-			{/* Background texture */}
-			<div className="absolute inset-0 z-0">
-				<Image
-					src="/grain-texture.jpg"
-					alt=""
-					fill
-					className="object-cover"
-				/>
-			</div>
+			{/* Background texture: a seamless tile, so it has no edges at any width */}
+			<div className="absolute inset-0 z-0 bg-[url(/services-grain.jpg)]" />
 
 			<div className="relative z-10 mx-auto max-w-7xl px-4 xl:px-12">
 				<div className="w-full px-4 py-20 xl:px-4">
