@@ -9,15 +9,8 @@ const HowWeDeliver = () => {
 			id="how-we-work"
 			className="relative bg-surface-ink overflow-hidden"
 		>
-			{/* Background texture */}
-			<div className="absolute inset-0 z-0 opacity-20">
-				<Image
-					src="/laser-print-texture.jpg"
-					alt=""
-					fill
-					className="object-cover"
-				/>
-			</div>
+			{/* Background texture: a seamless tile, so it has no edges at any width */}
+			<div className="absolute inset-0 z-0 bg-[url(/services-grain.jpg)] opacity-20" />
 			<div className="relative z-10 mx-auto max-w-7xl px-4 py-12 xl:px-16 xl:py-20">
 				<div className="grid gap-10 tablet:grid-cols-2 tablet:items-start">
 					{/* Team photo, desaturated like the design */}
