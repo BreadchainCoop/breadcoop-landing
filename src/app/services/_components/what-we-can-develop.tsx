@@ -12,7 +12,7 @@ const WhatWeCanDevelop = () => {
 		<Section id="what-we-develop">
 			<OverlappedHeading
 				title="WHAT WE CAN DEVELOP"
-				subTitle="We solve real problems with working software"
+				subTitle="Software, websites, advice and workshops"
 				titleClassName="text-primary-orange text-right"
 				subTitleClassName="text-left mr-auto ml-0"
 			/>

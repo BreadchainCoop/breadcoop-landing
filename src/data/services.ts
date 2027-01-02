@@ -150,7 +150,7 @@ export const ENGAGEMENTS: Engagement[] = [
 		name: "Monthly Services",
 		price: { from: 50, currency: "USD", per: "month" },
 		description:
-			"For ongoing work once something's live. The price depends on what you need each month.",
+			"We look after ongoing work once something's live, and the price depends on what you need each month.",
 	},
 ];
 
